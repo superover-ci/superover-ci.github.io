@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://superover-ci.github.io/sitemap.xml
